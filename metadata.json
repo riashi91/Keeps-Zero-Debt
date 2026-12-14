@@ -1,0 +1,6 @@
+{
+  "name": "Пріоритет закриття — Трекер боргів та витрат",
+  "description": "Персональний трекер погашення боргів (Снігова куля та Лавина) та обов'язкових щомісячних витрат у гривнях без реєстрації.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
